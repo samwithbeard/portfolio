@@ -19,6 +19,9 @@
   .work { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
   .piece { border: 1px solid #e5e5e5; aspect-ratio: 4 / 5; display: flex; align-items: center; justify-content: center; color: #999; font-size: 0.9rem; text-align: center; padding: 16px; }
   .piece img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .project { margin: 0 0 28px; }
+  .project h3 { margin: 0 0 4px; font-size: 1.1rem; font-weight: 650; }
+  .project .kind { color: #777; font-size: 0.9rem; margin: 0 0 6px; }
   footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid #e5e5e5; color: #777; font-size: 0.9rem; }
   @media (max-width: 520px) { .work { grid-template-columns: 1fr; } h1 { font-size: 2rem; } }
 </style>
@@ -47,7 +50,48 @@
 
   <section>
     <h2>Projekte</h2>
-    <p><a href="https://drinkanddrawaarau.ch">Drink X Draw</a> — Zeichnen, schnipseln, trinken in Aarau. Einmal im Monat, an wechselnden Orten.</p>
+
+    <div class="project">
+      <h3>Logo Kinderbaustelle</h3>
+      <p class="kind">Logo</p>
+      <!-- Bild folgt: <img src="bilder/kinderbaustelle.jpg" alt="Logo Kinderbaustelle"> -->
+    </div>
+
+    <div class="project">
+      <h3>Ausstellung bei Kramer</h3>
+      <p class="kind">Ausstellung</p>
+      <!-- Bild und Details folgen -->
+    </div>
+
+    <div class="project">
+      <h3>Telli Race</h3>
+      <p class="kind">Interaktive Installation, 2024</p>
+      <p>Am 31. August 2024 wurde das Tellihochhaus zur Rennstrecke: Auf zwei Hometrainern konnten Besucherinnen und Besucher die Lichter in den Büros der kantonalen Verwaltung steuern und gegeneinander Rennen fahren. <a href="https://github.com/samwithbeard/telliracer">Code auf GitHub</a></p>
+    </div>
+
+    <div class="project">
+      <h3>Telli Tower</h3>
+      <p class="kind">Animation / Open Source</p>
+      <p>Das Tellihochhaus in Aarau als animierte SVG-Grafik — die Stadt als Leinwand, Fenster als Pixel. <a href="https://github.com/samwithbeard/tellitower">Code auf GitHub</a></p>
+    </div>
+
+    <div class="project">
+      <h3>Logo Bauwagen</h3>
+      <p class="kind">Logo</p>
+      <!-- Bild folgt: <img src="bilder/bauwagen.jpg" alt="Logo Bauwagen"> -->
+    </div>
+
+    <div class="project">
+      <h3>Bossy Stamp</h3>
+      <p class="kind">Stempel</p>
+      <!-- Bild folgt: <img src="bilder/bossy-stamp.jpg" alt="Bossy Stamp"> -->
+    </div>
+
+    <div class="project">
+      <h3>Drink X Draw</h3>
+      <p class="kind">Zeichenformat, Aarau</p>
+      <p>Zeichnen, schnipseln, trinken — einmal im Monat an wechselnden Orten. <a href="https://drinkanddrawaarau.ch">drinkanddrawaarau.ch</a></p>
+    </div>
   </section>
 
   <section>
