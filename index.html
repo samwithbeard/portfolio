@@ -22,8 +22,14 @@
   .project { margin: 0 0 28px; }
   .project h3 { margin: 0 0 4px; font-size: 1.1rem; font-weight: 650; }
   .project .kind { color: #777; font-size: 0.9rem; margin: 0 0 6px; }
+  .project h4 { margin: 20px 0 8px; font-size: 1rem; font-weight: 650; }
+  .stempel { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 12px 0; }
+  .stempel figure { margin: 0; }
+  .stempel img { width: 100%; display: block; }
+  .stempel figcaption { color: #777; font-size: 0.85rem; margin-top: 4px; }
+  .stempel .wide { grid-column: 1 / -1; }
   footer { margin-top: 56px; padding-top: 16px; border-top: 1px solid #e5e5e5; color: #777; font-size: 0.9rem; }
-  @media (max-width: 520px) { .work { grid-template-columns: 1fr; } h1 { font-size: 2rem; } }
+  @media (max-width: 520px) { .work, .stempel { grid-template-columns: 1fr; } h1 { font-size: 2rem; } }
 </style>
 </head>
 <body>
@@ -71,8 +77,20 @@
 
     <div class="project">
       <h3>Ausstellung bei Kramer</h3>
-      <p class="kind">Ausstellung, 2023</p>
+      <p class="kind">Erste Einzelausstellung, Kramer Aarau, 2023</p>
+      <p>27 Arbeiten: gestempelte Tinte auf Papier (Woodpile-Serie), robotische Zeichnungen mit Fineliner und die Telli-Poster. Der Anfang meiner künstlerischen Arbeit — vom Stempeln und Bauen von Systemen, die Bilder erzeugen, hin zum Zeichnen von Hand.</p>
       <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/p/CoMWeClKWP7/" data-instgrm-version="14"><a href="https://www.instagram.com/p/CoMWeClKWP7/">Ausstellung bei Kramer auf Instagram ansehen</a></blockquote>
+
+      <h4>Stempelarbeiten</h4>
+      <p>Handgeschnitzte Stempel und Linolplatten, gedruckt mit Tinte auf Papier und Stoff — vom einzelnen Motiv bis zur Wand voller kleiner Bilder.</p>
+      <div class="stempel">
+        <figure class="wide"><img src="bilder/stempel-ausstellung.jpg" alt="Ausstellungswand mit vielen kleinen gerahmten Stempelbildern an blauer Wand"><figcaption>Kleine Stempelbilder, gerahmt an der Wand</figcaption></figure>
+        <figure><img src="bilder/stempel-blumenstrauss.jpg" alt="Schwarzer Stempeldruck eines Blumenstrausses auf weissem Papier"><figcaption>Blumenstrauss, Stempeldruck</figcaption></figure>
+        <figure><img src="bilder/stempel-linolplatte.jpg" alt="Türkise Linolplatte mit Schnitzwerkzeug und Spänen"><figcaption>Linolplatte beim Schnitzen</figcaption></figure>
+        <figure><img src="bilder/stempel-holzblock.jpg" alt="Schwarzer Stempeldruck eines Holzblocks mit Maserung"><figcaption>Holzblock, Stempeldruck</figcaption></figure>
+        <figure><img src="bilder/stempel-katzen.jpg" alt="Drei Katzen-Stempeldrucke in Rosa, Rot und Blau"><figcaption>Katzen, Stempeldruck in Farbe</figcaption></figure>
+        <figure class="wide"><img src="bilder/stempel-raster-gerahmt.jpg" alt="Zwei grosse gerahmte Rastermotive in Schwarz und Rotbraun"><figcaption>Rastermotive, gerahmt</figcaption></figure>
+      </div>
     </div>
 
     <div class="project">
